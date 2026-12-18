@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eng Amer Karim — Nafas | تنفّس: جلسة هدوء وسجل أنفاسك</title>
+<meta name="description" content="Nafas من Eng Amer Karim: موقع كامل للهدوء — جلسة تنفّس موجهة بمشهد متحرك وصوت، وسجل بيحفظ كل جلسة ومزاجك قبلها وبعدها.">
+<style>
+:root{--bg:#050d12;--panel:rgba(12,26,32,.78);--line:rgba(120,200,200,.20);--ink:#e6f6f5;--dim:#8fb3b6;--mint:#5fe0c8;--rose:#ff9fb8;--sand:#ffd9a0}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#050d12;color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+#bg{position:fixed;inset:0;z-index:0;width:100%;height:100%}
+.shell{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column}
+header{position:sticky;top:0;z-index:20;background:rgba(5,13,18,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1020px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;min-width:0}
+.dot{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#bff8ee,#2c8f83 60%,#155b54);box-shadow:0 0 22px rgba(95,224,200,.45);flex:none}
+h1{font-size:15.5px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{font-size:11.5px;color:var(--dim)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:1px solid transparent;color:var(--dim);padding:7px 12px;border-radius:999px;font-size:13px;cursor:pointer;font-family:inherit}
+nav button.on{color:#04211c;background:linear-gradient(135deg,var(--mint),#2c8f83);font-weight:800}
+nav button:hover{color:var(--ink)}
+main{flex:1;max-width:1020px;margin:0 auto;padding:18px 16px 40px;width:100%}
+section{display:none;animation:f .45s ease}
+section.on{display:block}
+@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h2{font-size:21px;margin:6px 0 4px}
+.lead{color:var(--dim);font-size:13.5px;margin:0 0 14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;backdrop-filter:blur(10px)}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.stage{position:relative;height:min(54vh,420px);min-height:300px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 120%,rgba(60,160,150,.22),rgba(5,13,18,.95) 62%);display:grid;place-items:center}
+#ring{position:absolute;border-radius:50%;border:1px solid rgba(95,224,200,.35);transition:none}
+#core{position:relative;width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#c9fff6,#3fb3a4 55%,#12564f);box-shadow:0 0 60px rgba(95,224,200,.45);display:grid;place-items:center;font-weight:800;color:#04211c;font-size:15px;transition:transform .2s linear}
+.stage .hint{position:absolute;bottom:12px;inset-inline:0;text-align:center;font-size:12px;color:var(--dim)}
+label{display:block;font-size:12px;color:var(--dim);margin:10px 0 4px}
+select,input[type=text],textarea{width:100%;background:rgba(6,20,24,.9);border:1px solid var(--line);color:var(--ink);border-radius:11px;padding:9px;font-size:14px;font-family:inherit}
+select:focus,textarea:focus{outline:none;border-color:var(--mint)}
+button.go{width:100%;margin-top:12px;padding:12px;border:0;border-radius:13px;background:linear-gradient(135deg,var(--mint),#2c8f83);color:#04211c;font-weight:800;font-size:15px;cursor:pointer;font-family:inherit}
+button.go.stop{background:linear-gradient(135deg,var(--rose),#b8567a);color:#210612}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.kv div{flex:1;min-width:90px;background:rgba(6,20,24,.7);border:1px solid var(--line);border-radius:12px;padding:9px;text-align:center}
+.kv b{display:block;font-size:19px;color:var(--sand)}
+.kv span{font-size:10.5px;color:var(--dim)}
+.moods{display:flex;gap:6px;margin-top:6px}
+.moods button{flex:1;padding:8px 0;border-radius:10px;border:1px solid var(--line);background:rgba(6,20,24,.9);color:var(--dim);font-size:12px;cursor:pointer;font-family:inherit}
+.moods button.on{border-color:var(--mint);color:var(--ink);font-weight:700}
+.chart{display:flex;gap:5px;align-items:flex-end;height:110px;margin-top:10px}
+.chart div{flex:1;background:linear-gradient(180deg,var(--mint),#1d6a61);border-radius:5px 5px 0 0;min-height:3px;position:relative}
+.chart div span{position:absolute;top:-16px;left:0;right:0;text-align:center;font-size:9.5px;color:var(--dim)}
+.axis{display:flex;gap:5px;font-size:9.5px;color:var(--dim);margin-top:3px}
+.axis span{flex:1;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}
+th,td{padding:7px 5px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:11px;color:var(--dim)}
+.empty{color:var(--dim);font-size:12.5px;text-align:center;padding:16px;border:1px dashed var(--line);border-radius:12px}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:15px;text-align:center;color:var(--dim);font-size:12px}
+.mini{background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:9px;padding:5px 10px;font-size:11.5px;cursor:pointer;font-family:inherit}
+.mini:hover{color:var(--mint);border-color:var(--mint)}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="shell">
+<header>
+  <div class="bar">
+    <div class="brand"><div class="dot"></div><div style="min-width:0"><h1>Eng Amer Karim — Nafas</h1><div class="tag">تنفّس · جلسة هدوء وسجل أنفاسك</div></div></div>
+    <nav id="nav">
+      <button data-s="breathe" class="on">تنفّس</button>
+      <button data-s="log">سجل الجلسات</button>
+      <button data-s="stats">إحصاءاتك</button>
+      <button data-s="about">عن الموقع</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="s-breathe" class="on">
+    <h2>تنفّس</h2>
+    <p class="lead">جلسة موجهة: شهيق ٤ ثواني، حبس ٧، زفير ٨. الدايرة بتكبر وتصغر معاك، والصوت بيرنّ عند كل تغيير.</p>
+    <div class="grid2">
+      <div>
+        <div class="stage">
+          <div id="ring"></div>
+          <div id="core">ابدأ</div>
+          <div class="hint" id="phaseHint">اضغط «ابدأ الجلسة» وسيب نفسك</div>
+        </div>
+        <div class="kv">
+          <div><b id="kCycle">0</b><span>دورة كاملة</span></div>
+          <div><b id="kTime">0:00</b><span>مدة الجلسة</span></div>
+          <div><b id="kToday">0</b><span>دقايق النهاردة</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <label>عدد الدورات</label>
+        <select id="cycles">
+          <option value="3">3 دورات (حوالي دقيقة وربع)</option>
+          <option value="5" selected>5 دورات (حوالي دقيقتين)</option>
+          <option value="8">8 دورات (حوالي ٣ دقايق ونص)</option>
+          <option value="12">12 دورة (حوالي ٥ دقايق)</option>
+        </select>
+        <label>الصوت</label>
+        <select id="soundMode">
+          <option value="on" selected>نغمة عند كل مرحلة</option>
+          <option value="soft">نغمة خفيفة بس</option>
+          <option value="off">بدون صوت</option>
+        </select>
+        <button class="go" id="start">ابدأ الجلسة</button>
+        <div id="after" style="display:none;margin-top:14px">
+          <label>حسّيت بإيه بعد الجلسة؟</label>
+          <div class="moods" id="moods">
+            <button data-m="1">تعبان</button>
+            <button data-m="2">عادي</button>
+            <button data-m="3" class="on">أهدى</button>
+            <button data-m="4">صفا</button>
+          </div>
+          <button class="go" id="saveSession">احفظ الجلسة</button>
+        </div>
+        <div class="hint" style="font-size:11.5px;color:var(--dim);margin-top:10px" id="tip">نصيحة: اقفل الشاشة على وضع السكون وسيب الجلسة تكمل.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-log">
+    <h2>سجل الجلسات</h2>
+    <p class="lead">كل جلسة بتتحفظ بالتاريخ والمدة والدورات والمزاج اللي حسّيت بيه بعدها.</p>
+    <div class="card">
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="mini" id="exp">تصدير السجل</button><button class="mini" id="clr">حذف الكل</button></div>
+      <table><thead><tr><th>التاريخ</th><th>المدة</th><th>دورات</th><th>المزاج</th><th></th></tr></thead><tbody id="logBody"></tbody></table>
+    </div>
+  </section>
+
+  <section id="s-stats">
+    <h2>إحصاءاتك</h2>
+    <p class="lead">الدقايق اللي قعدتها تتنفس في آخر ١٤ يوم.</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="chart" id="chart"></div>
+        <div class="axis" id="axis"></div>
+      </div>
+      <div class="card">
+        <div class="kv" style="margin-top:0">
+          <div><b id="sTotal">0</b><span>إجمالي الدقايق</span></div>
+          <div><b id="sCount">0</b><span>جلسات</span></div>
+        </div>
+        <div class="kv">
+          <div><b id="sStreak">0</b><span>أيام متتابعة</span></div>
+          <div><b id="sBest">0</b><span>أطول جلسة (دقيقة)</span></div>
+        </div>
+        <p class="lead" style="margin-top:14px;font-size:12.5px" id="sNote">ابدأ أول جلسة وهتلاقي أرقامك هنا.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-about">
+    <h2>عن الموقع</h2>
+    <p class="lead">نفس: موقع صغير عن التنفّس والهدوء، بيشتغل كله في متصفحك.</p>
+    <div class="card">
+      <p style="margin-top:0">الجلسة بتتبع نمط ٤-٧-٨: شهيق أربع ثواني، حبس سبع، زفير تمانية. الدايرة بتكبر مع الشهيق وبتصغر مع الزفير، والنغمة بتتولّد بـWeb Audio (مفيش ملفات صوت).</p>
+      <p>السجل والإحصاءات محفوظين على جهازك في localStorage، ومفيش أي حاجة بتتبعت لأي مكان. مفيش صور ولا حسابات ولا أسماء.</p>
+      <p style="color:var(--dim);font-size:12.5px;margin-bottom:0">Eng Amer Karim — Nafas</p>
+    </div>
+  </section>
+</main>
+<footer>Eng Amer Karim — Nafas · كل حاجة جوا المتصفح، ومحفوظة على جهازك.</footer>
+</div>
+<script>
+"use strict";
+/* nav */
+var nav=document.getElementById("nav");
+function show(n){
+  [].forEach.call(document.querySelectorAll("main section"),function(s){ s.classList.toggle("on",s.id==="s-"+n); });
+  [].forEach.call(nav.children,function(b){ b.classList.toggle("on",b.dataset.s===n); });
+  if(n==="stats") renderStats();
+  if(n==="log") renderLog();
+}
+nav.onclick=function(e){ if(e.target.dataset.s){ show(e.target.dataset.s); blip(520); } };
+
+/* background */
+var bg=document.getElementById("bg"), bx=bg.getContext("2d"), pts=[];
+function resizeBg(){
+  bg.width=innerWidth; bg.height=innerHeight;
+  pts=[]; for(var i=0;i<70;i++) pts.push({x:Math.random()*bg.width,y:Math.random()*bg.height,r:Math.random()*2+1,p:Math.random()*6.28,v:Math.random()*.4+.15});
+}
+function drawBg(t){
+  var g=bx.createLinearGradient(0,0,0,bg.height);
+  g.addColorStop(0,"#050d12"); g.addColorStop(1,"#07161c");
+  bx.fillStyle=g; bx.fillRect(0,0,bg.width,bg.height);
+  pts.forEach(function(p){
+    p.y-=p.v; p.p+=.02; if(p.y<-10){ p.y=bg.height+10; p.x=Math.random()*bg.width; }
+    bx.beginPath(); bx.arc(p.x+Math.sin(p.p)*8,p.y,p.r,0,7);
+    bx.fillStyle="rgba(95,224,200,"+(0.10+0.16*Math.abs(Math.sin(p.p))).toFixed(2)+")"; bx.fill();
+  });
+  requestAnimationFrame(drawBg);
+}
+
+/* audio */
+var actx=null;
+function audio(){ if(!actx){ try{ actx=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } if(actx&&actx.state==="suspended") actx.resume(); return actx; }
+function blip(freq,vol){
+  var mode=document.getElementById("soundMode").value;
+  if(mode==="off") return;
+  var a=audio(); if(!a) return;
+  var o=a.createOscillator(), g=a.createGain();
+  o.type="sine"; o.frequency.value=freq;
+  var v=(mode==="soft"?0.035:0.07)*(vol||1);
+  g.gain.setValueAtTime(.0001,a.currentTime);
+  g.gain.exponentialRampToValueAtTime(v,a.currentTime+.02);
+  g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+.9);
+  o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime+.95);
+}
+
+/* breathing engine */
+var running=false, phase=0, timer=null, t0=0, cyclesDone=0, totalCycles=5;
+var PHASES=[{n:"شهيق",d:4,f:440,scale:1.55},{n:"احبس",d:7,f:392,scale:1.55},{n:"زفير",d:8,f:330,scale:1}];
+var core=document.getElementById("core"), ring=document.getElementById("ring"), hint=document.getElementById("phaseHint");
+function setScale(s,ms){ core.style.transition="transform "+ms+"ms ease-in-out"; core.style.transform="scale("+s+")";
+  ring.style.transition="width "+ms+"ms ease-in-out,height "+ms+"ms ease-in-out,opacity "+ms+"ms";
+  ring.style.width=(118*s*1.75)+"px"; ring.style.height=(118*s*1.75)+"px"; ring.style.opacity=".9";
+}
+function tick(){
+  var p=PHASES[phase], ms=p.d*1000;
+  core.textContent=p.n;
+  hint.textContent=p.n+" · "+p.d+" ثواني"+(cyclesDone?(" · دورة "+(cyclesDone+1)+" من "+totalCycles):"");
+  setScale(p.scale,ms);
+  blip(p.f);
+  timer=setTimeout(function(){
+    phase++;
+    if(phase>=PHASES.length){
+      phase=0; cyclesDone++;
+      document.getElementById("kCycle").textContent=cyclesDone;
+      if(cyclesDone>=totalCycles){ finish(); return; }
+    }
+    tick();
+  },ms);
+}
+function startSession(){
+  if(running) return;
+  running=true; phase=0; cyclesDone=0; t0=Date.now();
+  totalCycles=parseInt(document.getElementById("cycles").value,10);
+  document.getElementById("start").textContent="اقفل الجلسة";
+  document.getElementById("start").classList.add("stop");
+  document.getElementById("after").style.display="none";
+  audio(); tick();
+  clearInterval(window._clock);
+  window._clock=setInterval(function(){
+    var s=Math.floor((Date.now()-t0)/1000);
+    document.getElementById("kTime").textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+  },500);
+}
+function finish(){
+  clearTimeout(timer); clearInterval(window._clock);
+  running=false;
+  core.textContent="خلصت";
+  hint.textContent="خد نفس عميق مرة أخيرة، وسجّل إحساسك.";
+  setScale(1,600);
+  blip(523,1.2);
+  document.getElementById("start").textContent="ابدأ الجلسة";
+  document.getElementById("start").classList.remove("stop");
+  document.getElementById("after").style.display="block";
+  window._lastSession={ts:Date.now(),seconds:Math.round((Date.now()-t0)/1000),cycles:cyclesDone};
+}
+document.getElementById("start").onclick=function(){
+  if(running){ clearTimeout(timer); clearInterval(window._clock); running=false;
+    this.textContent="ابدأ الجلسة"; this.classList.remove("stop"); core.textContent="ابدأ"; setScale(1,400);
+    hint.textContent="وقفت الجلسة. تقدر تبدأ من جديد في أي وقت."; return; }
+  startSession();
+};
+
+/* sessions */
+var KEY="nafas_sessions_v1", mood=3;
+function sessions(){ try{ return JSON.parse(localStorage.getItem(KEY)||"[]"); }catch(e){ return []; } }
+function persist(l){ try{ localStorage.setItem(KEY,JSON.stringify(l)); }catch(e){} }
+document.getElementById("moods").onclick=function(e){
+  if(!e.target.dataset.m) return;
+  mood=parseInt(e.target.dataset.m,10);
+  [].forEach.call(this.children,function(b){ b.classList.toggle("on",b.dataset.m===String(mood)); });
+};
+document.getElementById("saveSession").onclick=function(){
+  if(!window._lastSession) return;
+  var l=sessions();
+  l.unshift({ts:window._lastSession.ts,seconds:window._lastSession.seconds,cycles:window._lastSession.cycles,mood:mood});
+  persist(l);
+  window._lastSession=null;
+  document.getElementById("after").style.display="none";
+  document.getElementById("tip").textContent="اتحفظت ("+l.length+" جلسة). تقدر تشوفها في سجل الجلسات.";
+  renderLog(); renderStats(); blip(660);
+};
+function fmt(ts){ return new Date(ts).toLocaleString("ar-EG",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}); }
+var MOODNAME={1:"تعبان",2:"عادي",3:"أهدى",4:"صفا"};
+function renderLog(){
+  var l=sessions(), b=document.getElementById("logBody");
+  if(!l.length){ b.innerHTML='<tr><td colspan="5" class="empty">لسه مفيش جلسات محفوظة.</td></tr>'; return; }
+  b.innerHTML="";
+  l.forEach(function(s,i){
+    var tr=document.createElement("tr");
+    tr.innerHTML="<td>"+fmt(s.ts)+"</td><td>"+Math.max(1,Math.round(s.seconds/60))+" د</td><td>"+s.cycles+"</td><td>"+MOODNAME[s.mood]+"</td>"+
+      "<td><button class='mini' data-i='"+i+"'>حذف</button></td>";
+    b.appendChild(tr);
+  });
+  [].forEach.call(b.querySelectorAll("button"),function(btn){
+    btn.onclick=function(){ var l2=sessions(); l2.splice(+btn.dataset.i,1); persist(l2); renderLog(); renderStats(); };
+  });
+}
+function renderStats(){
+  var l=sessions(), total=0, best=0;
+  l.forEach(function(s){ total+=s.seconds/60; best=Math.max(best,s.seconds/60); });
+  document.getElementById("sTotal").textContent=Math.round(total);
+  document.getElementById("sCount").textContent=l.length;
+  document.getElementById("sBest").textContent=Math.round(best);
+  var days={}, today=new Date(); today.setHours(0,0,0,0);
+  l.forEach(function(s){ var d=new Date(s.ts); d.setHours(0,0,0,0); days[d.getTime()]=(days[d.getTime()]||0)+s.seconds/60; });
+  var streak=0, d=new Date(today.getTime());
+  if(!days[d.getTime()]) d.setDate(d.getDate()-1);
+  while(days[d.getTime()]){ streak++; d.setDate(d.getDate()-1); }
+  document.getElementById("sStreak").textContent=streak;
+  var mins=[]; for(var i=13;i>=0;i--){ var dd=new Date(today.getTime()); dd.setDate(dd.getDate()-i); mins.push(Math.round(days[dd.getTime()]||0)); }
+  var max=Math.max(1,Math.max.apply(null,mins));
+  var ch=document.getElementById("chart"); ch.innerHTML="";
+  mins.forEach(function(m){ var b=document.createElement("div"); b.style.height=Math.round(m/max*95)+5+"px"; if(m) b.innerHTML="<span>"+m+"</span>"; b.title=m+" دقيقة"; ch.appendChild(b); });
+  var ax=document.getElementById("axis"); ax.innerHTML="";
+  for(var j=13;j>=0;j--){ var x=document.createElement("span"); var dt=new Date(today.getTime()); dt.setDate(dt.getDate()-j); x.textContent=dt.getDate(); ax.appendChild(x); }
+  var todayMin=Math.round(days[today.getTime()]||0);
+  document.getElementById("kToday").textContent=todayMin;
+  document.getElementById("sNote").textContent=l.length?("آخر جلسة: "+fmt(l[0].ts)+" — حسّيت إنك "+MOODNAME[l[0].mood]+"."):"ابدأ أول جلسة وهتلاقي أرقامك هنا.";
+}
+document.getElementById("exp").onclick=function(){
+  var blob=new Blob([JSON.stringify(sessions(),null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="nafas-sessions.json"; a.click(); URL.revokeObjectURL(a.href);
+};
+document.getElementById("clr").onclick=function(){ if(confirm("حذف كل الجلسات من هذا الجهاز؟")){ persist([]); renderLog(); renderStats(); } };
+
+resizeBg(); drawBg(0); renderLog(); renderStats();
+addEventListener("resize",resizeBg);
+</script>
+</body>
+</html>
